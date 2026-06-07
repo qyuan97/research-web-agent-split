@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+httpx>=0.26
+beautifulsoup4>=4.12
+crawl4ai>=0.4
+pydantic-ai>=0.0.52
+pytest>=8.0
